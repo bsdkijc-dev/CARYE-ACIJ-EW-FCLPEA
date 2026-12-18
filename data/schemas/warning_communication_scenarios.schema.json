@@ -1,0 +1,56 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://jpais.local/schemas/agent62/warning_communication_scenarios.schema.json",
+  "title": "warning_communication_scenarios",
+  "type": "object",
+  "required": [
+    "record_id",
+    "data_origin",
+    "synthetic_flag",
+    "created_at",
+    "schema_version",
+    "provenance_status"
+  ],
+  "properties": {
+    "record_id": {
+      "type": "string"
+    },
+    "data_origin": {
+      "type": "string"
+    },
+    "synthetic_flag": {
+      "type": "boolean"
+    },
+    "created_at": {
+      "type": "string"
+    },
+    "schema_version": {
+      "type": "string"
+    },
+    "provenance_status": {
+      "type": "string"
+    },
+    "community_id": {
+      "type": "string"
+    },
+    "channel": {
+      "type": "string"
+    },
+    "language_tier": {
+      "type": "string"
+    },
+    "simulated_delivery_minutes": {
+      "type": "integer"
+    },
+    "human_approval_gate_passed": {
+      "type": "boolean"
+    },
+    "sent_to_real_people": {
+      "type": "boolean"
+    },
+    "two_way_feedback_enabled": {
+      "type": "boolean"
+    }
+  },
+  "additionalProperties": false
+}

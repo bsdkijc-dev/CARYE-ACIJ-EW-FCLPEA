@@ -1,0 +1,9 @@
+{
+  "agent_id": "CARYE-ACIJ-EW-FCLPEA",
+  "version": "1.0.0",
+  "seed": 20261218,
+  "datasets": 29,
+  "total_synthetic_rows": 6982,
+  "files_hashed": 144,
+  "synthetic_only": true
+}

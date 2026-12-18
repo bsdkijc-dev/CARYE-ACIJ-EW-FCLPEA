@@ -1,0 +1,6 @@
+gate_id,action,status,human_approval_required
+GATE-01,Phase 1 Read-Only Audit,APPROVED_COMPLETED,False
+GATE-02,Phase 2 Synthetic Pilot Build,APPROVED_IN_SANDBOX,True
+GATE-03,Install software / modify host system,LOCKED,True
+GATE-04,Contact government / cooperatives / communities,LOCKED,True
+GATE-05,Send real warnings / deploy live alert service,LOCKED,True

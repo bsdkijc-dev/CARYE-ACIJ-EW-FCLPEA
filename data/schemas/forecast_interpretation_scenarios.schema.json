@@ -1,0 +1,56 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://jpais.local/schemas/agent62/forecast_interpretation_scenarios.schema.json",
+  "title": "forecast_interpretation_scenarios",
+  "type": "object",
+  "required": [
+    "record_id",
+    "data_origin",
+    "synthetic_flag",
+    "created_at",
+    "schema_version",
+    "provenance_status"
+  ],
+  "properties": {
+    "record_id": {
+      "type": "string"
+    },
+    "data_origin": {
+      "type": "string"
+    },
+    "synthetic_flag": {
+      "type": "boolean"
+    },
+    "created_at": {
+      "type": "string"
+    },
+    "schema_version": {
+      "type": "string"
+    },
+    "provenance_status": {
+      "type": "string"
+    },
+    "forecast_record_id": {
+      "type": "string"
+    },
+    "language": {
+      "type": "string"
+    },
+    "plain_language_summary": {
+      "type": "string"
+    },
+    "uncertainty_included": {
+      "type": "boolean"
+    },
+    "forecast_vs_obs_distinguished": {
+      "type": "boolean"
+    },
+    "sensational_language_free": {
+      "type": "boolean"
+    },
+    "specialist_referral_note": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": false
+}

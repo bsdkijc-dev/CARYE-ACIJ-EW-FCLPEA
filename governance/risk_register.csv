@@ -1,0 +1,6 @@
+risk_id,risk,mitigation
+RSK-01,Unauthorized authority impersonation (BMKG/BNPB/BPBD),Automated impersonation guard + human approval gate
+RSK-02,Synthetic alerts mistaken for live warnings,Explicit synthetic_flag + separated directories
+RSK-03,Offline/low-literacy exclusion,Non-digital-first channel matrix
+RSK-04,Unpaid youth volunteering disguised as jobs,Remuneration & lawful payment source validator
+RSK-05,Privacy/geolocation leakage,Aggregate-only segments; prohibited PII validator

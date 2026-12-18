@@ -1,0 +1,121 @@
+record_id,data_origin,synthetic_flag,created_at,schema_version,provenance_status,producer_system,commodity_label,planting_window,climate_sensitivity,specialist_referral_required
+AGC-0001,SYNTHETIC_PILOT,True,2026-12-18T15:09:54+07:00,1.0.0,SYNTHETIC_PILOT_VERIFIED_SCHEMA,rainfed_crops,Synthetic Rainfed Crops Profile 001,MH_Oct_Mar,very_high,False
+AGC-0002,SYNTHETIC_PILOT,True,2026-12-18T15:09:54+07:00,1.0.0,SYNTHETIC_PILOT_VERIFIED_SCHEMA,irrigated_crops,Synthetic Irrigated Crops Profile 002,MK2_Aug_Oct,very_high,True
+AGC-0003,SYNTHETIC_PILOT,True,2026-12-18T15:09:54+07:00,1.0.0,SYNTHETIC_PILOT_VERIFIED_SCHEMA,horticulture,Synthetic Horticulture Profile 003,year_round,very_high,True
+AGC-0004,SYNTHETIC_PILOT,True,2026-12-18T15:09:54+07:00,1.0.0,SYNTHETIC_PILOT_VERIFIED_SCHEMA,plantation_crops,Synthetic Plantation Crops Profile 004,MK1_Apr_Jul,very_high,False
+AGC-0005,SYNTHETIC_PILOT,True,2026-12-18T15:09:54+07:00,1.0.0,SYNTHETIC_PILOT_VERIFIED_SCHEMA,livestock,Synthetic Livestock Profile 005,MK2_Aug_Oct,high,True
+AGC-0006,SYNTHETIC_PILOT,True,2026-12-18T15:09:54+07:00,1.0.0,SYNTHETIC_PILOT_VERIFIED_SCHEMA,poultry,Synthetic Poultry Profile 006,MH_Oct_Mar,very_high,False
+AGC-0007,SYNTHETIC_PILOT,True,2026-12-18T15:09:54+07:00,1.0.0,SYNTHETIC_PILOT_VERIFIED_SCHEMA,aquaculture,Synthetic Aquaculture Profile 007,MK2_Aug_Oct,high,False
+AGC-0008,SYNTHETIC_PILOT,True,2026-12-18T15:09:54+07:00,1.0.0,SYNTHETIC_PILOT_VERIFIED_SCHEMA,small_scale_fisheries,Synthetic Small Scale Fisheries Profile 008,year_round,high,False
+AGC-0009,SYNTHETIC_PILOT,True,2026-12-18T15:09:54+07:00,1.0.0,SYNTHETIC_PILOT_VERIFIED_SCHEMA,rainfed_crops,Synthetic Rainfed Crops Profile 009,MK2_Aug_Oct,moderate,False
+AGC-0010,SYNTHETIC_PILOT,True,2026-12-18T15:09:54+07:00,1.0.0,SYNTHETIC_PILOT_VERIFIED_SCHEMA,irrigated_crops,Synthetic Irrigated Crops Profile 010,year_round,high,False
+AGC-0011,SYNTHETIC_PILOT,True,2026-12-18T15:09:54+07:00,1.0.0,SYNTHETIC_PILOT_VERIFIED_SCHEMA,horticulture,Synthetic Horticulture Profile 011,MK1_Apr_Jul,high,True
+AGC-0012,SYNTHETIC_PILOT,True,2026-12-18T15:09:54+07:00,1.0.0,SYNTHETIC_PILOT_VERIFIED_SCHEMA,plantation_crops,Synthetic Plantation Crops Profile 012,MK1_Apr_Jul,high,True
+AGC-0013,SYNTHETIC_PILOT,True,2026-12-18T15:09:54+07:00,1.0.0,SYNTHETIC_PILOT_VERIFIED_SCHEMA,livestock,Synthetic Livestock Profile 013,MH_Oct_Mar,high,True
+AGC-0014,SYNTHETIC_PILOT,True,2026-12-18T15:09:54+07:00,1.0.0,SYNTHETIC_PILOT_VERIFIED_SCHEMA,poultry,Synthetic Poultry Profile 014,year_round,moderate,True
+AGC-0015,SYNTHETIC_PILOT,True,2026-12-18T15:09:54+07:00,1.0.0,SYNTHETIC_PILOT_VERIFIED_SCHEMA,aquaculture,Synthetic Aquaculture Profile 015,MH_Oct_Mar,moderate,False
+AGC-0016,SYNTHETIC_PILOT,True,2026-12-18T15:09:54+07:00,1.0.0,SYNTHETIC_PILOT_VERIFIED_SCHEMA,small_scale_fisheries,Synthetic Small Scale Fisheries Profile 016,MK1_Apr_Jul,high,True
+AGC-0017,SYNTHETIC_PILOT,True,2026-12-18T15:09:54+07:00,1.0.0,SYNTHETIC_PILOT_VERIFIED_SCHEMA,rainfed_crops,Synthetic Rainfed Crops Profile 017,year_round,very_high,True
+AGC-0018,SYNTHETIC_PILOT,True,2026-12-18T15:09:54+07:00,1.0.0,SYNTHETIC_PILOT_VERIFIED_SCHEMA,irrigated_crops,Synthetic Irrigated Crops Profile 018,MK1_Apr_Jul,high,True
+AGC-0019,SYNTHETIC_PILOT,True,2026-12-18T15:09:54+07:00,1.0.0,SYNTHETIC_PILOT_VERIFIED_SCHEMA,horticulture,Synthetic Horticulture Profile 019,MK1_Apr_Jul,very_high,True
+AGC-0020,SYNTHETIC_PILOT,True,2026-12-18T15:09:54+07:00,1.0.0,SYNTHETIC_PILOT_VERIFIED_SCHEMA,plantation_crops,Synthetic Plantation Crops Profile 020,MK2_Aug_Oct,moderate,True
+AGC-0021,SYNTHETIC_PILOT,True,2026-12-18T15:09:54+07:00,1.0.0,SYNTHETIC_PILOT_VERIFIED_SCHEMA,livestock,Synthetic Livestock Profile 021,MK1_Apr_Jul,high,True
+AGC-0022,SYNTHETIC_PILOT,True,2026-12-18T15:09:54+07:00,1.0.0,SYNTHETIC_PILOT_VERIFIED_SCHEMA,poultry,Synthetic Poultry Profile 022,MH_Oct_Mar,very_high,True
+AGC-0023,SYNTHETIC_PILOT,True,2026-12-18T15:09:54+07:00,1.0.0,SYNTHETIC_PILOT_VERIFIED_SCHEMA,aquaculture,Synthetic Aquaculture Profile 023,year_round,very_high,False
+AGC-0024,SYNTHETIC_PILOT,True,2026-12-18T15:09:54+07:00,1.0.0,SYNTHETIC_PILOT_VERIFIED_SCHEMA,small_scale_fisheries,Synthetic Small Scale Fisheries Profile 024,year_round,moderate,True
+AGC-0025,SYNTHETIC_PILOT,True,2026-12-18T15:09:54+07:00,1.0.0,SYNTHETIC_PILOT_VERIFIED_SCHEMA,rainfed_crops,Synthetic Rainfed Crops Profile 025,year_round,high,True
+AGC-0026,SYNTHETIC_PILOT,True,2026-12-18T15:09:54+07:00,1.0.0,SYNTHETIC_PILOT_VERIFIED_SCHEMA,irrigated_crops,Synthetic Irrigated Crops Profile 026,MK2_Aug_Oct,very_high,False
+AGC-0027,SYNTHETIC_PILOT,True,2026-12-18T15:09:54+07:00,1.0.0,SYNTHETIC_PILOT_VERIFIED_SCHEMA,horticulture,Synthetic Horticulture Profile 027,MK1_Apr_Jul,moderate,False
+AGC-0028,SYNTHETIC_PILOT,True,2026-12-18T15:09:54+07:00,1.0.0,SYNTHETIC_PILOT_VERIFIED_SCHEMA,plantation_crops,Synthetic Plantation Crops Profile 028,MK2_Aug_Oct,high,True
+AGC-0029,SYNTHETIC_PILOT,True,2026-12-18T15:09:54+07:00,1.0.0,SYNTHETIC_PILOT_VERIFIED_SCHEMA,livestock,Synthetic Livestock Profile 029,year_round,moderate,False
+AGC-0030,SYNTHETIC_PILOT,True,2026-12-18T15:09:54+07:00,1.0.0,SYNTHETIC_PILOT_VERIFIED_SCHEMA,poultry,Synthetic Poultry Profile 030,MK2_Aug_Oct,high,True
+AGC-0031,SYNTHETIC_PILOT,True,2026-12-18T15:09:54+07:00,1.0.0,SYNTHETIC_PILOT_VERIFIED_SCHEMA,aquaculture,Synthetic Aquaculture Profile 031,MK1_Apr_Jul,high,False
+AGC-0032,SYNTHETIC_PILOT,True,2026-12-18T15:09:54+07:00,1.0.0,SYNTHETIC_PILOT_VERIFIED_SCHEMA,small_scale_fisheries,Synthetic Small Scale Fisheries Profile 032,MK1_Apr_Jul,very_high,False
+AGC-0033,SYNTHETIC_PILOT,True,2026-12-18T15:09:54+07:00,1.0.0,SYNTHETIC_PILOT_VERIFIED_SCHEMA,rainfed_crops,Synthetic Rainfed Crops Profile 033,MK2_Aug_Oct,moderate,False
+AGC-0034,SYNTHETIC_PILOT,True,2026-12-18T15:09:54+07:00,1.0.0,SYNTHETIC_PILOT_VERIFIED_SCHEMA,irrigated_crops,Synthetic Irrigated Crops Profile 034,MH_Oct_Mar,very_high,True
+AGC-0035,SYNTHETIC_PILOT,True,2026-12-18T15:09:54+07:00,1.0.0,SYNTHETIC_PILOT_VERIFIED_SCHEMA,horticulture,Synthetic Horticulture Profile 035,MH_Oct_Mar,very_high,False
+AGC-0036,SYNTHETIC_PILOT,True,2026-12-18T15:09:54+07:00,1.0.0,SYNTHETIC_PILOT_VERIFIED_SCHEMA,plantation_crops,Synthetic Plantation Crops Profile 036,year_round,very_high,False
+AGC-0037,SYNTHETIC_PILOT,True,2026-12-18T15:09:54+07:00,1.0.0,SYNTHETIC_PILOT_VERIFIED_SCHEMA,livestock,Synthetic Livestock Profile 037,year_round,high,True
+AGC-0038,SYNTHETIC_PILOT,True,2026-12-18T15:09:54+07:00,1.0.0,SYNTHETIC_PILOT_VERIFIED_SCHEMA,poultry,Synthetic Poultry Profile 038,MK2_Aug_Oct,high,False
+AGC-0039,SYNTHETIC_PILOT,True,2026-12-18T15:09:54+07:00,1.0.0,SYNTHETIC_PILOT_VERIFIED_SCHEMA,aquaculture,Synthetic Aquaculture Profile 039,MK1_Apr_Jul,high,False
+AGC-0040,SYNTHETIC_PILOT,True,2026-12-18T15:09:54+07:00,1.0.0,SYNTHETIC_PILOT_VERIFIED_SCHEMA,small_scale_fisheries,Synthetic Small Scale Fisheries Profile 040,MH_Oct_Mar,moderate,False
+AGC-0041,SYNTHETIC_PILOT,True,2026-12-18T15:09:54+07:00,1.0.0,SYNTHETIC_PILOT_VERIFIED_SCHEMA,rainfed_crops,Synthetic Rainfed Crops Profile 041,MK2_Aug_Oct,moderate,False
+AGC-0042,SYNTHETIC_PILOT,True,2026-12-18T15:09:54+07:00,1.0.0,SYNTHETIC_PILOT_VERIFIED_SCHEMA,irrigated_crops,Synthetic Irrigated Crops Profile 042,MK1_Apr_Jul,very_high,True
+AGC-0043,SYNTHETIC_PILOT,True,2026-12-18T15:09:54+07:00,1.0.0,SYNTHETIC_PILOT_VERIFIED_SCHEMA,horticulture,Synthetic Horticulture Profile 043,MH_Oct_Mar,high,False
+AGC-0044,SYNTHETIC_PILOT,True,2026-12-18T15:09:54+07:00,1.0.0,SYNTHETIC_PILOT_VERIFIED_SCHEMA,plantation_crops,Synthetic Plantation Crops Profile 044,MK2_Aug_Oct,high,False
+AGC-0045,SYNTHETIC_PILOT,True,2026-12-18T15:09:54+07:00,1.0.0,SYNTHETIC_PILOT_VERIFIED_SCHEMA,livestock,Synthetic Livestock Profile 045,MH_Oct_Mar,moderate,True
+AGC-0046,SYNTHETIC_PILOT,True,2026-12-18T15:09:54+07:00,1.0.0,SYNTHETIC_PILOT_VERIFIED_SCHEMA,poultry,Synthetic Poultry Profile 046,MH_Oct_Mar,moderate,True
+AGC-0047,SYNTHETIC_PILOT,True,2026-12-18T15:09:54+07:00,1.0.0,SYNTHETIC_PILOT_VERIFIED_SCHEMA,aquaculture,Synthetic Aquaculture Profile 047,MH_Oct_Mar,moderate,True
+AGC-0048,SYNTHETIC_PILOT,True,2026-12-18T15:09:54+07:00,1.0.0,SYNTHETIC_PILOT_VERIFIED_SCHEMA,small_scale_fisheries,Synthetic Small Scale Fisheries Profile 048,year_round,very_high,False
+AGC-0049,SYNTHETIC_PILOT,True,2026-12-18T15:09:54+07:00,1.0.0,SYNTHETIC_PILOT_VERIFIED_SCHEMA,rainfed_crops,Synthetic Rainfed Crops Profile 049,MK2_Aug_Oct,high,False
+AGC-0050,SYNTHETIC_PILOT,True,2026-12-18T15:09:54+07:00,1.0.0,SYNTHETIC_PILOT_VERIFIED_SCHEMA,irrigated_crops,Synthetic Irrigated Crops Profile 050,MK2_Aug_Oct,high,True
+AGC-0051,SYNTHETIC_PILOT,True,2026-12-18T15:09:54+07:00,1.0.0,SYNTHETIC_PILOT_VERIFIED_SCHEMA,horticulture,Synthetic Horticulture Profile 051,MK2_Aug_Oct,moderate,True
+AGC-0052,SYNTHETIC_PILOT,True,2026-12-18T15:09:54+07:00,1.0.0,SYNTHETIC_PILOT_VERIFIED_SCHEMA,plantation_crops,Synthetic Plantation Crops Profile 052,MH_Oct_Mar,high,False
+AGC-0053,SYNTHETIC_PILOT,True,2026-12-18T15:09:54+07:00,1.0.0,SYNTHETIC_PILOT_VERIFIED_SCHEMA,livestock,Synthetic Livestock Profile 053,MK2_Aug_Oct,high,False
+AGC-0054,SYNTHETIC_PILOT,True,2026-12-18T15:09:54+07:00,1.0.0,SYNTHETIC_PILOT_VERIFIED_SCHEMA,poultry,Synthetic Poultry Profile 054,MH_Oct_Mar,moderate,True
+AGC-0055,SYNTHETIC_PILOT,True,2026-12-18T15:09:54+07:00,1.0.0,SYNTHETIC_PILOT_VERIFIED_SCHEMA,aquaculture,Synthetic Aquaculture Profile 055,year_round,very_high,False
+AGC-0056,SYNTHETIC_PILOT,True,2026-12-18T15:09:54+07:00,1.0.0,SYNTHETIC_PILOT_VERIFIED_SCHEMA,small_scale_fisheries,Synthetic Small Scale Fisheries Profile 056,MK1_Apr_Jul,high,True
+AGC-0057,SYNTHETIC_PILOT,True,2026-12-18T15:09:54+07:00,1.0.0,SYNTHETIC_PILOT_VERIFIED_SCHEMA,rainfed_crops,Synthetic Rainfed Crops Profile 057,year_round,moderate,False
+AGC-0058,SYNTHETIC_PILOT,True,2026-12-18T15:09:54+07:00,1.0.0,SYNTHETIC_PILOT_VERIFIED_SCHEMA,irrigated_crops,Synthetic Irrigated Crops Profile 058,MH_Oct_Mar,moderate,True
+AGC-0059,SYNTHETIC_PILOT,True,2026-12-18T15:09:54+07:00,1.0.0,SYNTHETIC_PILOT_VERIFIED_SCHEMA,horticulture,Synthetic Horticulture Profile 059,MK1_Apr_Jul,moderate,True
+AGC-0060,SYNTHETIC_PILOT,True,2026-12-18T15:09:54+07:00,1.0.0,SYNTHETIC_PILOT_VERIFIED_SCHEMA,plantation_crops,Synthetic Plantation Crops Profile 060,MK2_Aug_Oct,very_high,True
+AGC-0061,SYNTHETIC_PILOT,True,2026-12-18T15:09:54+07:00,1.0.0,SYNTHETIC_PILOT_VERIFIED_SCHEMA,livestock,Synthetic Livestock Profile 061,MH_Oct_Mar,moderate,False
+AGC-0062,SYNTHETIC_PILOT,True,2026-12-18T15:09:54+07:00,1.0.0,SYNTHETIC_PILOT_VERIFIED_SCHEMA,poultry,Synthetic Poultry Profile 062,year_round,high,True
+AGC-0063,SYNTHETIC_PILOT,True,2026-12-18T15:09:54+07:00,1.0.0,SYNTHETIC_PILOT_VERIFIED_SCHEMA,aquaculture,Synthetic Aquaculture Profile 063,MK1_Apr_Jul,very_high,False
+AGC-0064,SYNTHETIC_PILOT,True,2026-12-18T15:09:54+07:00,1.0.0,SYNTHETIC_PILOT_VERIFIED_SCHEMA,small_scale_fisheries,Synthetic Small Scale Fisheries Profile 064,year_round,moderate,False
+AGC-0065,SYNTHETIC_PILOT,True,2026-12-18T15:09:54+07:00,1.0.0,SYNTHETIC_PILOT_VERIFIED_SCHEMA,rainfed_crops,Synthetic Rainfed Crops Profile 065,MH_Oct_Mar,high,False
+AGC-0066,SYNTHETIC_PILOT,True,2026-12-18T15:09:54+07:00,1.0.0,SYNTHETIC_PILOT_VERIFIED_SCHEMA,irrigated_crops,Synthetic Irrigated Crops Profile 066,year_round,high,False
+AGC-0067,SYNTHETIC_PILOT,True,2026-12-18T15:09:54+07:00,1.0.0,SYNTHETIC_PILOT_VERIFIED_SCHEMA,horticulture,Synthetic Horticulture Profile 067,year_round,moderate,False
+AGC-0068,SYNTHETIC_PILOT,True,2026-12-18T15:09:54+07:00,1.0.0,SYNTHETIC_PILOT_VERIFIED_SCHEMA,plantation_crops,Synthetic Plantation Crops Profile 068,MK1_Apr_Jul,very_high,True
+AGC-0069,SYNTHETIC_PILOT,True,2026-12-18T15:09:54+07:00,1.0.0,SYNTHETIC_PILOT_VERIFIED_SCHEMA,livestock,Synthetic Livestock Profile 069,MK1_Apr_Jul,high,True
+AGC-0070,SYNTHETIC_PILOT,True,2026-12-18T15:09:54+07:00,1.0.0,SYNTHETIC_PILOT_VERIFIED_SCHEMA,poultry,Synthetic Poultry Profile 070,MH_Oct_Mar,moderate,False
+AGC-0071,SYNTHETIC_PILOT,True,2026-12-18T15:09:54+07:00,1.0.0,SYNTHETIC_PILOT_VERIFIED_SCHEMA,aquaculture,Synthetic Aquaculture Profile 071,MH_Oct_Mar,very_high,True
+AGC-0072,SYNTHETIC_PILOT,True,2026-12-18T15:09:54+07:00,1.0.0,SYNTHETIC_PILOT_VERIFIED_SCHEMA,small_scale_fisheries,Synthetic Small Scale Fisheries Profile 072,year_round,very_high,True
+AGC-0073,SYNTHETIC_PILOT,True,2026-12-18T15:09:54+07:00,1.0.0,SYNTHETIC_PILOT_VERIFIED_SCHEMA,rainfed_crops,Synthetic Rainfed Crops Profile 073,MK2_Aug_Oct,high,False
+AGC-0074,SYNTHETIC_PILOT,True,2026-12-18T15:09:54+07:00,1.0.0,SYNTHETIC_PILOT_VERIFIED_SCHEMA,irrigated_crops,Synthetic Irrigated Crops Profile 074,year_round,high,True
+AGC-0075,SYNTHETIC_PILOT,True,2026-12-18T15:09:54+07:00,1.0.0,SYNTHETIC_PILOT_VERIFIED_SCHEMA,horticulture,Synthetic Horticulture Profile 075,MK2_Aug_Oct,moderate,False
+AGC-0076,SYNTHETIC_PILOT,True,2026-12-18T15:09:54+07:00,1.0.0,SYNTHETIC_PILOT_VERIFIED_SCHEMA,plantation_crops,Synthetic Plantation Crops Profile 076,MH_Oct_Mar,very_high,False
+AGC-0077,SYNTHETIC_PILOT,True,2026-12-18T15:09:54+07:00,1.0.0,SYNTHETIC_PILOT_VERIFIED_SCHEMA,livestock,Synthetic Livestock Profile 077,MK2_Aug_Oct,very_high,True
+AGC-0078,SYNTHETIC_PILOT,True,2026-12-18T15:09:54+07:00,1.0.0,SYNTHETIC_PILOT_VERIFIED_SCHEMA,poultry,Synthetic Poultry Profile 078,MK1_Apr_Jul,moderate,True
+AGC-0079,SYNTHETIC_PILOT,True,2026-12-18T15:09:54+07:00,1.0.0,SYNTHETIC_PILOT_VERIFIED_SCHEMA,aquaculture,Synthetic Aquaculture Profile 079,year_round,moderate,True
+AGC-0080,SYNTHETIC_PILOT,True,2026-12-18T15:09:54+07:00,1.0.0,SYNTHETIC_PILOT_VERIFIED_SCHEMA,small_scale_fisheries,Synthetic Small Scale Fisheries Profile 080,MH_Oct_Mar,very_high,True
+AGC-0081,SYNTHETIC_PILOT,True,2026-12-18T15:09:54+07:00,1.0.0,SYNTHETIC_PILOT_VERIFIED_SCHEMA,rainfed_crops,Synthetic Rainfed Crops Profile 081,MH_Oct_Mar,moderate,True
+AGC-0082,SYNTHETIC_PILOT,True,2026-12-18T15:09:54+07:00,1.0.0,SYNTHETIC_PILOT_VERIFIED_SCHEMA,irrigated_crops,Synthetic Irrigated Crops Profile 082,MK2_Aug_Oct,high,True
+AGC-0083,SYNTHETIC_PILOT,True,2026-12-18T15:09:54+07:00,1.0.0,SYNTHETIC_PILOT_VERIFIED_SCHEMA,horticulture,Synthetic Horticulture Profile 083,MK2_Aug_Oct,moderate,True
+AGC-0084,SYNTHETIC_PILOT,True,2026-12-18T15:09:54+07:00,1.0.0,SYNTHETIC_PILOT_VERIFIED_SCHEMA,plantation_crops,Synthetic Plantation Crops Profile 084,year_round,very_high,True
+AGC-0085,SYNTHETIC_PILOT,True,2026-12-18T15:09:54+07:00,1.0.0,SYNTHETIC_PILOT_VERIFIED_SCHEMA,livestock,Synthetic Livestock Profile 085,MH_Oct_Mar,very_high,True
+AGC-0086,SYNTHETIC_PILOT,True,2026-12-18T15:09:54+07:00,1.0.0,SYNTHETIC_PILOT_VERIFIED_SCHEMA,poultry,Synthetic Poultry Profile 086,MH_Oct_Mar,high,True
+AGC-0087,SYNTHETIC_PILOT,True,2026-12-18T15:09:54+07:00,1.0.0,SYNTHETIC_PILOT_VERIFIED_SCHEMA,aquaculture,Synthetic Aquaculture Profile 087,MK1_Apr_Jul,moderate,False
+AGC-0088,SYNTHETIC_PILOT,True,2026-12-18T15:09:54+07:00,1.0.0,SYNTHETIC_PILOT_VERIFIED_SCHEMA,small_scale_fisheries,Synthetic Small Scale Fisheries Profile 088,year_round,very_high,False
+AGC-0089,SYNTHETIC_PILOT,True,2026-12-18T15:09:54+07:00,1.0.0,SYNTHETIC_PILOT_VERIFIED_SCHEMA,rainfed_crops,Synthetic Rainfed Crops Profile 089,MK1_Apr_Jul,high,True
+AGC-0090,SYNTHETIC_PILOT,True,2026-12-18T15:09:54+07:00,1.0.0,SYNTHETIC_PILOT_VERIFIED_SCHEMA,irrigated_crops,Synthetic Irrigated Crops Profile 090,year_round,high,False
+AGC-0091,SYNTHETIC_PILOT,True,2026-12-18T15:09:54+07:00,1.0.0,SYNTHETIC_PILOT_VERIFIED_SCHEMA,horticulture,Synthetic Horticulture Profile 091,year_round,high,False
+AGC-0092,SYNTHETIC_PILOT,True,2026-12-18T15:09:54+07:00,1.0.0,SYNTHETIC_PILOT_VERIFIED_SCHEMA,plantation_crops,Synthetic Plantation Crops Profile 092,MH_Oct_Mar,very_high,True
+AGC-0093,SYNTHETIC_PILOT,True,2026-12-18T15:09:54+07:00,1.0.0,SYNTHETIC_PILOT_VERIFIED_SCHEMA,livestock,Synthetic Livestock Profile 093,MK1_Apr_Jul,very_high,True
+AGC-0094,SYNTHETIC_PILOT,True,2026-12-18T15:09:54+07:00,1.0.0,SYNTHETIC_PILOT_VERIFIED_SCHEMA,poultry,Synthetic Poultry Profile 094,year_round,very_high,False
+AGC-0095,SYNTHETIC_PILOT,True,2026-12-18T15:09:54+07:00,1.0.0,SYNTHETIC_PILOT_VERIFIED_SCHEMA,aquaculture,Synthetic Aquaculture Profile 095,MK1_Apr_Jul,moderate,True
+AGC-0096,SYNTHETIC_PILOT,True,2026-12-18T15:09:54+07:00,1.0.0,SYNTHETIC_PILOT_VERIFIED_SCHEMA,small_scale_fisheries,Synthetic Small Scale Fisheries Profile 096,MH_Oct_Mar,high,False
+AGC-0097,SYNTHETIC_PILOT,True,2026-12-18T15:09:54+07:00,1.0.0,SYNTHETIC_PILOT_VERIFIED_SCHEMA,rainfed_crops,Synthetic Rainfed Crops Profile 097,MK1_Apr_Jul,moderate,False
+AGC-0098,SYNTHETIC_PILOT,True,2026-12-18T15:09:54+07:00,1.0.0,SYNTHETIC_PILOT_VERIFIED_SCHEMA,irrigated_crops,Synthetic Irrigated Crops Profile 098,MH_Oct_Mar,very_high,False
+AGC-0099,SYNTHETIC_PILOT,True,2026-12-18T15:09:54+07:00,1.0.0,SYNTHETIC_PILOT_VERIFIED_SCHEMA,horticulture,Synthetic Horticulture Profile 099,MK1_Apr_Jul,very_high,False
+AGC-0100,SYNTHETIC_PILOT,True,2026-12-18T15:09:54+07:00,1.0.0,SYNTHETIC_PILOT_VERIFIED_SCHEMA,plantation_crops,Synthetic Plantation Crops Profile 100,MK1_Apr_Jul,high,False
+AGC-0101,SYNTHETIC_PILOT,True,2026-12-18T15:09:54+07:00,1.0.0,SYNTHETIC_PILOT_VERIFIED_SCHEMA,livestock,Synthetic Livestock Profile 101,year_round,high,True
+AGC-0102,SYNTHETIC_PILOT,True,2026-12-18T15:09:54+07:00,1.0.0,SYNTHETIC_PILOT_VERIFIED_SCHEMA,poultry,Synthetic Poultry Profile 102,MK2_Aug_Oct,moderate,True
+AGC-0103,SYNTHETIC_PILOT,True,2026-12-18T15:09:54+07:00,1.0.0,SYNTHETIC_PILOT_VERIFIED_SCHEMA,aquaculture,Synthetic Aquaculture Profile 103,year_round,very_high,True
+AGC-0104,SYNTHETIC_PILOT,True,2026-12-18T15:09:54+07:00,1.0.0,SYNTHETIC_PILOT_VERIFIED_SCHEMA,small_scale_fisheries,Synthetic Small Scale Fisheries Profile 104,year_round,very_high,True
+AGC-0105,SYNTHETIC_PILOT,True,2026-12-18T15:09:54+07:00,1.0.0,SYNTHETIC_PILOT_VERIFIED_SCHEMA,rainfed_crops,Synthetic Rainfed Crops Profile 105,MK2_Aug_Oct,moderate,False
+AGC-0106,SYNTHETIC_PILOT,True,2026-12-18T15:09:54+07:00,1.0.0,SYNTHETIC_PILOT_VERIFIED_SCHEMA,irrigated_crops,Synthetic Irrigated Crops Profile 106,year_round,high,False
+AGC-0107,SYNTHETIC_PILOT,True,2026-12-18T15:09:54+07:00,1.0.0,SYNTHETIC_PILOT_VERIFIED_SCHEMA,horticulture,Synthetic Horticulture Profile 107,MH_Oct_Mar,moderate,False
+AGC-0108,SYNTHETIC_PILOT,True,2026-12-18T15:09:54+07:00,1.0.0,SYNTHETIC_PILOT_VERIFIED_SCHEMA,plantation_crops,Synthetic Plantation Crops Profile 108,MH_Oct_Mar,high,False
+AGC-0109,SYNTHETIC_PILOT,True,2026-12-18T15:09:54+07:00,1.0.0,SYNTHETIC_PILOT_VERIFIED_SCHEMA,livestock,Synthetic Livestock Profile 109,MH_Oct_Mar,moderate,False
+AGC-0110,SYNTHETIC_PILOT,True,2026-12-18T15:09:54+07:00,1.0.0,SYNTHETIC_PILOT_VERIFIED_SCHEMA,poultry,Synthetic Poultry Profile 110,MK1_Apr_Jul,very_high,False
+AGC-0111,SYNTHETIC_PILOT,True,2026-12-18T15:09:54+07:00,1.0.0,SYNTHETIC_PILOT_VERIFIED_SCHEMA,aquaculture,Synthetic Aquaculture Profile 111,MK1_Apr_Jul,very_high,False
+AGC-0112,SYNTHETIC_PILOT,True,2026-12-18T15:09:54+07:00,1.0.0,SYNTHETIC_PILOT_VERIFIED_SCHEMA,small_scale_fisheries,Synthetic Small Scale Fisheries Profile 112,year_round,very_high,True
+AGC-0113,SYNTHETIC_PILOT,True,2026-12-18T15:09:54+07:00,1.0.0,SYNTHETIC_PILOT_VERIFIED_SCHEMA,rainfed_crops,Synthetic Rainfed Crops Profile 113,MH_Oct_Mar,moderate,False
+AGC-0114,SYNTHETIC_PILOT,True,2026-12-18T15:09:54+07:00,1.0.0,SYNTHETIC_PILOT_VERIFIED_SCHEMA,irrigated_crops,Synthetic Irrigated Crops Profile 114,MK2_Aug_Oct,moderate,False
+AGC-0115,SYNTHETIC_PILOT,True,2026-12-18T15:09:54+07:00,1.0.0,SYNTHETIC_PILOT_VERIFIED_SCHEMA,horticulture,Synthetic Horticulture Profile 115,year_round,high,True
+AGC-0116,SYNTHETIC_PILOT,True,2026-12-18T15:09:54+07:00,1.0.0,SYNTHETIC_PILOT_VERIFIED_SCHEMA,plantation_crops,Synthetic Plantation Crops Profile 116,MK1_Apr_Jul,high,True
+AGC-0117,SYNTHETIC_PILOT,True,2026-12-18T15:09:54+07:00,1.0.0,SYNTHETIC_PILOT_VERIFIED_SCHEMA,livestock,Synthetic Livestock Profile 117,MH_Oct_Mar,very_high,False
+AGC-0118,SYNTHETIC_PILOT,True,2026-12-18T15:09:54+07:00,1.0.0,SYNTHETIC_PILOT_VERIFIED_SCHEMA,poultry,Synthetic Poultry Profile 118,MK1_Apr_Jul,moderate,False
+AGC-0119,SYNTHETIC_PILOT,True,2026-12-18T15:09:54+07:00,1.0.0,SYNTHETIC_PILOT_VERIFIED_SCHEMA,aquaculture,Synthetic Aquaculture Profile 119,MK2_Aug_Oct,high,True
+AGC-0120,SYNTHETIC_PILOT,True,2026-12-18T15:09:54+07:00,1.0.0,SYNTHETIC_PILOT_VERIFIED_SCHEMA,small_scale_fisheries,Synthetic Small Scale Fisheries Profile 120,MH_Oct_Mar,high,True

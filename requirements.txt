@@ -1,0 +1,8 @@
+pandas
+numpy
+pydantic
+jsonschema
+duckdb
+pyarrow
+matplotlib
+pytest

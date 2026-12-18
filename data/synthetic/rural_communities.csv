@@ -1,0 +1,13 @@
+record_id,data_origin,synthetic_flag,created_at,schema_version,provenance_status,community_id,community_label,province_context,agroecological_zone,connectivity_tier,primary_hazard_exposure,non_digital_channel_required
+COM-0001,SYNTHETIC_PILOT,True,2026-12-18T15:09:54+07:00,1.0.0,SYNTHETIC_PILOT_VERIFIED_SCHEMA,COM-0001,Fictional Rural Community 01,Jawa Barat,Highland Horticulture,intermittent,drought,True
+COM-0002,SYNTHETIC_PILOT,True,2026-12-18T15:09:54+07:00,1.0.0,SYNTHETIC_PILOT_VERIFIED_SCHEMA,COM-0002,Fictional Rural Community 02,Jawa Tengah,Irrigated Rice Basin,moderate,heatwave_heat_stress,True
+COM-0003,SYNTHETIC_PILOT,True,2026-12-18T15:09:54+07:00,1.0.0,SYNTHETIC_PILOT_VERIFIED_SCHEMA,COM-0003,Fictional Rural Community 03,Jawa Timur,Rainfed Maize & Livestock,intermittent,drought,True
+COM-0004,SYNTHETIC_PILOT,True,2026-12-18T15:09:54+07:00,1.0.0,SYNTHETIC_PILOT_VERIFIED_SCHEMA,COM-0004,Fictional Rural Community 04,NTB,Semi-Arid Dryland,intermittent,strong_winds,True
+COM-0005,SYNTHETIC_PILOT,True,2026-12-18T15:09:54+07:00,1.0.0,SYNTHETIC_PILOT_VERIFIED_SCHEMA,COM-0005,Fictional Rural Community 05,NTT,Drought-Prone Savanna,moderate,strong_winds,True
+COM-0006,SYNTHETIC_PILOT,True,2026-12-18T15:09:54+07:00,1.0.0,SYNTHETIC_PILOT_VERIFIED_SCHEMA,COM-0006,Fictional Rural Community 06,Sulawesi Selatan,Coastal Aquaculture & Rice,moderate,extreme_rainfall,True
+COM-0007,SYNTHETIC_PILOT,True,2026-12-18T15:09:54+07:00,1.0.0,SYNTHETIC_PILOT_VERIFIED_SCHEMA,COM-0007,Fictional Rural Community 07,Sulawesi Tengah,Slope Plantation,intermittent,strong_winds,True
+COM-0008,SYNTHETIC_PILOT,True,2026-12-18T15:09:54+07:00,1.0.0,SYNTHETIC_PILOT_VERIFIED_SCHEMA,COM-0008,Fictional Rural Community 08,Sumatera Barat,Upland Mixed Farming,intermittent,strong_winds,True
+COM-0009,SYNTHETIC_PILOT,True,2026-12-18T15:09:54+07:00,1.0.0,SYNTHETIC_PILOT_VERIFIED_SCHEMA,COM-0009,Fictional Rural Community 09,Sumatera Utara,Highland Vegetable,low,storms,True
+COM-0010,SYNTHETIC_PILOT,True,2026-12-18T15:09:54+07:00,1.0.0,SYNTHETIC_PILOT_VERIFIED_SCHEMA,COM-0010,Fictional Rural Community 10,Lampung,Lowland Cassava & Coffee,low,extreme_rainfall,True
+COM-0011,SYNTHETIC_PILOT,True,2026-12-18T15:09:54+07:00,1.0.0,SYNTHETIC_PILOT_VERIFIED_SCHEMA,COM-0011,Fictional Rural Community 11,Kalimantan Selatan,Peat & Tidal Rice,intermittent,heatwave_heat_stress,True
+COM-0012,SYNTHETIC_PILOT,True,2026-12-18T15:09:54+07:00,1.0.0,SYNTHETIC_PILOT_VERIFIED_SCHEMA,COM-0012,Fictional Rural Community 12,Bali,Subak Irrigated Terrace,low,heatwave_heat_stress,True

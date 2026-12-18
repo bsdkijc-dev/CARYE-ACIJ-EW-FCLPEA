@@ -1,0 +1,19 @@
+{
+  "title": "CARYE Agent 62 Climate-Information Justice Synthetic Pilot (v1.0)",
+  "id": "judicialcollege/carye-62-climate-info-justice-synthetic-pilot",
+  "licenses": [
+    {
+      "name": "MIT"
+    }
+  ],
+  "isPrivate": true,
+  "description": "100% synthetic pilot dataset (seed=20261218) for Micro-Agent 62 (CARYE-ACIJ-EW-FCLPEA v1.0) in the JPAIS Social Recovery and Inclusive Employment Programme. 29 normalized datasets (6,982 rows), strictly separated from observed weather/disaster data. NOT real BMKG/BNPB warnings.",
+  "keywords": [
+    "climate-information-justice",
+    "early-warning",
+    "synthetic-data",
+    "indonesia",
+    "rural-youth",
+    "jpais"
+  ]
+}

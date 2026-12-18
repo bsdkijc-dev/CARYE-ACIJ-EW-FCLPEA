@@ -1,0 +1,50 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://jpais.local/schemas/agent62/seasonal_climate_scenarios.schema.json",
+  "title": "seasonal_climate_scenarios",
+  "type": "object",
+  "required": [
+    "record_id",
+    "data_origin",
+    "synthetic_flag",
+    "created_at",
+    "schema_version",
+    "provenance_status"
+  ],
+  "properties": {
+    "record_id": {
+      "type": "string"
+    },
+    "data_origin": {
+      "type": "string"
+    },
+    "synthetic_flag": {
+      "type": "boolean"
+    },
+    "created_at": {
+      "type": "string"
+    },
+    "schema_version": {
+      "type": "string"
+    },
+    "provenance_status": {
+      "type": "string"
+    },
+    "community_id": {
+      "type": "string"
+    },
+    "season_label": {
+      "type": "string"
+    },
+    "enso_phase": {
+      "type": "string"
+    },
+    "rainfall_anomaly_pct": {
+      "type": "number"
+    },
+    "uncertainty_disclosure": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": false
+}

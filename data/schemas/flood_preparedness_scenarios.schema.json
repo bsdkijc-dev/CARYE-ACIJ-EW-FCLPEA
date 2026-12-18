@@ -1,0 +1,47 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://jpais.local/schemas/agent62/flood_preparedness_scenarios.schema.json",
+  "title": "flood_preparedness_scenarios",
+  "type": "object",
+  "required": [
+    "record_id",
+    "data_origin",
+    "synthetic_flag",
+    "created_at",
+    "schema_version",
+    "provenance_status"
+  ],
+  "properties": {
+    "record_id": {
+      "type": "string"
+    },
+    "data_origin": {
+      "type": "string"
+    },
+    "synthetic_flag": {
+      "type": "boolean"
+    },
+    "created_at": {
+      "type": "string"
+    },
+    "schema_version": {
+      "type": "string"
+    },
+    "provenance_status": {
+      "type": "string"
+    },
+    "community_id": {
+      "type": "string"
+    },
+    "drainage_bottleneck_risk": {
+      "type": "string"
+    },
+    "official_flood_warning_anchored": {
+      "type": "boolean"
+    },
+    "unsafe_crossing_instructions_blocked": {
+      "type": "boolean"
+    }
+  },
+  "additionalProperties": false
+}
