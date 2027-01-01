@@ -8,27 +8,27 @@
     "bytes": 61
   },
   "CHANGELOG.md": {
-    "sha256": "6ae132dd490adff78c368e022cf9712c3f6bc69b6de118e8b0ec7935da8f084d",
-    "bytes": 157
+    "sha256": "bd2d01b2a6939ee83e9d64b36aa9e6abfa46a0688d07c26b87976129fc3f5e62",
+    "bytes": 2950
   },
   "CITATION.cff": {
-    "sha256": "feafb2d6a32fbe9e41aef25bb71becd14e854bc2b39239604a901e55ae206a99",
-    "bytes": 117
+    "sha256": "d81490523264d3ce4340ee9c6350dce84ad71ccbd087915705d9855c6f6e07fa",
+    "bytes": 908
   },
   "LICENSE": {
     "sha256": "0d530054cb0d34f0b049cc508920f6d8882106833a263ffb9a3316a675df6796",
     "bytes": 86
   },
   "README.md": {
-    "sha256": "6ea95b03c927c473430da707bc0bd2ea305dfa45678e109e002c821ae5af37a8",
-    "bytes": 1025
+    "sha256": "1668eda8d4fda7da81ba6d5eef53392781efa304b36b9d24a79f6517650fde24",
+    "bytes": 2511
   },
   "data/manifests/dataset-metadata.json": {
-    "sha256": "9dc394bd9c00405644d9357333b6834a7d0c31c67eb383fe74d265139ee70bc3",
-    "bytes": 675
+    "sha256": "576d62662044b91293a8fe3db82772d949d1c69997f4e3f420a14d1e6e624b38",
+    "bytes": 662
   },
   "data/manifests/dataset_summary.json": {
-    "sha256": "3f4f904367f2c5ab82f559b7122a9878cd2d99c3d31e81053aecee7c40c62ad4",
+    "sha256": "35ecd82c4be02651a75a3d6b2487324c9c539189870bd68fb853158f41c71006",
     "bytes": 181
   },
   "data/reference/jpais_integration_contracts.csv": {
@@ -40,8 +40,8 @@
     "bytes": 2135
   },
   "data/reference/verified_legal_anchors.csv": {
-    "sha256": "dae109036ea5ab5a08e9c86ac09d6fcd0b74656eef14b37eb251fb4126837854",
-    "bytes": 985
+    "sha256": "4ae10cff5a328a2faf9407f22507dd6ce8c053613cf0fde663cc95e246aa92a5",
+    "bytes": 1421
   },
   "data/schemas/aggregate_producer_segments.schema.json": {
     "sha256": "1f7afe4622611f596f1e10a5e39233bf816200a6c12b39d9e662d81a345fae9c",
@@ -160,12 +160,12 @@
     "bytes": 1153
   },
   "data/synthetic/aggregate_producer_segments.csv": {
-    "sha256": "b5fe6b8d3635ea5b81fd06af41d3a80cf83ab0d68222b72711ebf336361ccb8d",
-    "bytes": 103155
+    "sha256": "4f2d76c2b47899f1e0fa03c37e5c6ffd7055944f789804ee54a7f3904879cb49",
+    "bytes": 103074
   },
   "data/synthetic/aggregate_producer_segments.parquet": {
-    "sha256": "e24024dc1ae25f37511c3329e7fbb7b8e54cc8ec93e4c52b2097ea62c77b6e39",
-    "bytes": 13505
+    "sha256": "35e16ce70e1d8e7d2c03bfd6f83ec8e0b2b232e33ba5b135ef04b346ef437d59",
+    "bytes": 13370
   },
   "data/synthetic/aggregate_youth_segments.csv": {
     "sha256": "f8ce66362dd11ff993823ff4369a2a518ceaa2f1ae004d7ec3ae1e11dff70fba",
@@ -176,12 +176,12 @@
     "bytes": 13347
   },
   "data/synthetic/agricultural_categories.csv": {
-    "sha256": "bcb33ac79a2ecbc993423d4f4e976d71d49164b4444a1d71c1b8db3a5eea628d",
-    "bytes": 20436
+    "sha256": "f0e26dd8ca1135527c94200f18768c4d947e9f3ff9c329ff4db88fda415a7bff",
+    "bytes": 20413
   },
   "data/synthetic/agricultural_categories.parquet": {
-    "sha256": "1fbf3bb8dc45fc070fc749aff2a843206fe39d3ffffbfbd22dd4bc41617e3053",
-    "bytes": 9134
+    "sha256": "256bc0fd25479d731f85625310e9fee44973c7e5ca4f8314a2dfd5d87ea2712d",
+    "bytes": 9051
   },
   "data/synthetic/agricultural_exposure_scenarios.csv": {
     "sha256": "b70f21d803489b997d92ade5b454b52e52e4183f4dc2c27f703152091adfbe69",
@@ -200,28 +200,28 @@
     "bytes": 8099
   },
   "data/synthetic/carye_62_synthetic.duckdb": {
-    "sha256": "67765af1cdf499da5e9c90de7713fbcf1ca5d52cfcd276385bab8cf1bc198d72",
-    "bytes": 7876608
+    "sha256": "af9731e36299fb51644424f58caaf111f1ff71b9ac6e9405a092c472302a3f71",
+    "bytes": 1454080
   },
   "data/synthetic/carye_62_synthetic.sqlite": {
-    "sha256": "610889f363d1d1ce58a18e25327863b546eba1bf5f0af03e762dad851a7a9ddd",
-    "bytes": 1384448
+    "sha256": "2d739fb9c8a28a7b2d4b9fa36658a2aef60bdbc565920df72d994e4a25e91cf0",
+    "bytes": 1409024
   },
   "data/synthetic/climate_data_quality_scenarios.csv": {
-    "sha256": "7ae3f0e0b5838c5ed878da5e05425760ccd1cefe0a251f615b7eea2345af23c5",
-    "bytes": 23886
+    "sha256": "8d3a5998166380a87cb88aeabcdccd630f417a5caadc03a4395a7aa4537cf4d5",
+    "bytes": 23901
   },
   "data/synthetic/climate_data_quality_scenarios.parquet": {
-    "sha256": "86322babb04fd194ce6a015362cabb5620d977e122d8e63b48566c76e1ce8ed2",
-    "bytes": 7964
+    "sha256": "575905ce43934b13359f8b7e8a17a5763cc253ae2f6e3bc7c73fc725c4b4053a",
+    "bytes": 7912
   },
   "data/synthetic/climate_forecast_scenarios.csv": {
-    "sha256": "9905dde73a89293b5ab51f35c0fdfaf94a8ebebd2ba6e5a9fa60d84967b0152b",
-    "bytes": 89489
+    "sha256": "84df387d85239e9472edb56bdfbe64e7c2182b8f041c3c8668aec2bec792e7d7",
+    "bytes": 89494
   },
   "data/synthetic/climate_forecast_scenarios.parquet": {
-    "sha256": "7f018f6b52df4a267852aac54d75feee79b002b3c16e33cf1f920a55bb3bfe7f",
-    "bytes": 16099
+    "sha256": "7533d84f10b51369237e3bd825ddba87868109a344cb0e6cfc2d086dbab3c6c4",
+    "bytes": 18671
   },
   "data/synthetic/climate_hazard_scenarios.csv": {
     "sha256": "3b62c63b37c062eb66c4802fd4fdc199e85308c88be09ff9c1ce9a005090e467",
@@ -240,12 +240,12 @@
     "bytes": 7257
   },
   "data/synthetic/climate_observation_scenarios.csv": {
-    "sha256": "00a57b836c6e879d47f7d63d81e92e18d09dd40954d2867d8cd34a052537a65f",
-    "bytes": 54069
+    "sha256": "1f3a0e8e0386d06cddce76f155360791eeb90297adc09a9075c285bd53e439fe",
+    "bytes": 53955
   },
   "data/synthetic/climate_observation_scenarios.parquet": {
-    "sha256": "2773272587b6de1c8c72dfc5fb5d742d94a070bd7bbcdb5d1759420909ac51d1",
-    "bytes": 12702
+    "sha256": "00bb54bdad243f0d898def1f05e50cc7a1f754c7409f47c29f69e943e0c1c2eb",
+    "bytes": 14026
   },
   "data/synthetic/climate_service_enterprise_scenarios.csv": {
     "sha256": "c47716382001a7f2f701fc40cdab7b80840b0b9ed23e6645233431dc0e22b41d",
@@ -264,28 +264,28 @@
     "bytes": 8475
   },
   "data/synthetic/crop_preparedness_scenarios.csv": {
-    "sha256": "51a62aed7f12bcad6889888352284b03feb3bbb01691e936ccea227ebc5dd48d",
-    "bytes": 27646
+    "sha256": "46c60da27d66fa17b1d7cd263d578c0326d1d900e8ea79f5cc712238d42d8f36",
+    "bytes": 27161
   },
   "data/synthetic/crop_preparedness_scenarios.parquet": {
-    "sha256": "3062a686c5e281024a8d251db5467bd238c417f56f7d1486b0b3df9d221ad761",
-    "bytes": 7946
+    "sha256": "a0404b68791336dd42fc9e73f5ccf1fcbca22c0975505a7be6c35c6b42f2006e",
+    "bytes": 7873
   },
   "data/synthetic/drought_preparedness_scenarios.csv": {
-    "sha256": "0730d5855defbb5ffd701c52e2c1bdc7df7c8a166f6035ee6e126cfe7c68cdd4",
-    "bytes": 24429
+    "sha256": "5b8ae4d13dea82f8bb0faa869a73083812fbe4b3d844b0585dacead54712ba05",
+    "bytes": 24549
   },
   "data/synthetic/drought_preparedness_scenarios.parquet": {
-    "sha256": "5bcf51e2ab942ac5bf5da02e0d1b32b675c33fad763dc04fb6de079536e6f085",
-    "bytes": 8294
+    "sha256": "74479d4a55a7bb0a09c8f16367d79ba253d77c380493482308f7279116851d28",
+    "bytes": 8231
   },
   "data/synthetic/early_warning_threshold_scenarios.csv": {
-    "sha256": "e4e85c63e6b288c1cbdadc8d0d96afa7716b4cb765df78450d67d6d98802e7eb",
-    "bytes": 34648
+    "sha256": "3581b9c04827dc0ff057d48677700448ab83e8c8cc80358a53d2c50c09564085",
+    "bytes": 35460
   },
   "data/synthetic/early_warning_threshold_scenarios.parquet": {
-    "sha256": "5ec7db06f0d69fa010b9c54f11a95cce6d06c7db4d3aaf2197cc801a04f6c8c6",
-    "bytes": 10923
+    "sha256": "40e28fdad3af074745db26488f2bab835933ce3e96fe58ee9bd03bd79f34e3f6",
+    "bytes": 10804
   },
   "data/synthetic/evaluation_indicators.csv": {
     "sha256": "d264c6a3f5f2d369ac7a381ff3a032b84222529c7e922f15b7a2dfe4d1c878fe",
@@ -312,28 +312,28 @@
     "bytes": 8015
   },
   "data/synthetic/forecast_interpretation_scenarios.csv": {
-    "sha256": "76094cde977daa8f75298e47a8f8f155d672e3f7981871bac2035fb0a9a09153",
-    "bytes": 68484
+    "sha256": "e87f2b61fb7d127d15b6a3547282b0a312ce13f1b4e8d36b8ec9dccf620c56a1",
+    "bytes": 91741
   },
   "data/synthetic/forecast_interpretation_scenarios.parquet": {
-    "sha256": "16d9168b6feafa93326c6d28ca53d096327cdb7bf170ab0948a549ca14bc4775",
-    "bytes": 11411
+    "sha256": "6d1c3417e0259702a7587fc0999cda6f0186ae0ee305ddd6ae5a2712df134d26",
+    "bytes": 14554
   },
   "data/synthetic/inclusion_scenarios.csv": {
-    "sha256": "ba18256943bfc7ac14cb6169c7e974329e92070dac79bdb35722c2ac270e9132",
-    "bytes": 30215
+    "sha256": "d206075fe83179535fcb3844fcc753aedff81241ee57954c263f676e799d66eb",
+    "bytes": 30190
   },
   "data/synthetic/inclusion_scenarios.parquet": {
-    "sha256": "484325e2e800ffeb6d510bd6918eec80c91289eb502bd7753bc91d2df84b08ab",
-    "bytes": 8239
+    "sha256": "d7139c9f54f69ca2e2c1c05a599493d474ef88314742aa0627af8571275c7168",
+    "bytes": 8167
   },
   "data/synthetic/livestock_aquaculture_preparedness_scenarios.csv": {
-    "sha256": "4dd1fd7066ee2e1b55ad2cd4cdda924d1f6141d118ca4a2e771747f251bdb2e0",
-    "bytes": 18856
+    "sha256": "2e6d2c9862c5c8a57ce0cc4faa37f7f7a753340e0e5c43d3f42657be729747fd",
+    "bytes": 18795
   },
   "data/synthetic/livestock_aquaculture_preparedness_scenarios.parquet": {
-    "sha256": "67502c0097e3cdbbd96ad2a290d346bf5b731957efbe55b6b031b64fcdaad8dd",
-    "bytes": 7034
+    "sha256": "19dcf8106d5ccc90059f07506c5225db3b94e2a18bf75c37944ebfc6c5709c19",
+    "bytes": 6960
   },
   "data/synthetic/misinformation_scenarios.csv": {
     "sha256": "8d69b796a7c1e760c95392994441edc64087a022ccd67c3219fae43b595f1804",
@@ -344,32 +344,32 @@
     "bytes": 7757
   },
   "data/synthetic/policy_interventions.csv": {
-    "sha256": "ffc76b868f2d38dd12c49d76f9980a08ba9d5990fc5f0313086fbc55471c7ee7",
-    "bytes": 23901
+    "sha256": "06aaf48b0d2c06e954c503292a86afd6e8d7e8016e76475c9bc61bdc056bd89f",
+    "bytes": 23872
   },
   "data/synthetic/policy_interventions.parquet": {
-    "sha256": "fe1c60b0d8073fd84950583d63d71c214adc56b3bb61788d5301e5ad0c126829",
-    "bytes": 7923
+    "sha256": "46a4a2161fcb0d06084e9d2a403ee3da799f703cf2aa388b719b2ab5a84e0915",
+    "bytes": 7799
   },
   "data/synthetic/policy_simulation_20_scenarios.csv": {
-    "sha256": "e18beb4fdfdb334b933068e1f2543247b1005bb8178a4c910379bfef61c68c70",
-    "bytes": 8037
+    "sha256": "b8b835ed5ea5ed5f37a416cb0e0ce845ca7b590bcf8fcc12c83373136d491363",
+    "bytes": 9357
   },
   "data/synthetic/regulatory_instruments.csv": {
-    "sha256": "bc772b7feb3e60f7e73bacc722ea4460fa01eeb845a277ee8c2e1b64377c83b6",
-    "bytes": 23330
+    "sha256": "740726b51e0a1a352dc622cf022f83694793a920e13bdcbc6c893e246212d6fd",
+    "bytes": 23310
   },
   "data/synthetic/regulatory_instruments.parquet": {
-    "sha256": "c3c8c699bcdaf6df1c5253c9bf2e13c2192a8ea43d58cd4718058203d22402d0",
-    "bytes": 7154
+    "sha256": "b6d1077a2365b558ae04b2472aaa852dbad06498091caf7db94c74c3cb1f38cb",
+    "bytes": 7111
   },
   "data/synthetic/regulatory_provisions.csv": {
-    "sha256": "be4166834755ce6dc2b0d092ed902f148260478802ae7d694a99f55121424da7",
+    "sha256": "934565e1368b0b59798025cc3d0d1e6e4a39286287f54db7b5ac9d261e2cd7d1",
     "bytes": 37198
   },
   "data/synthetic/regulatory_provisions.parquet": {
-    "sha256": "66ec11dacddd695e768e590aaa174855608faf1739e46a8b2fb1449b106160ad",
-    "bytes": 8651
+    "sha256": "45679a5711c1f7fd6321710383abb3e3b9aa24701fbec36b659a615aaf08db86",
+    "bytes": 8453
   },
   "data/synthetic/rural_communities.csv": {
     "sha256": "763614b8601f3abaf0faffeaed34396a2c951e21cb0b9f6500a8d6f666337892",
@@ -380,36 +380,36 @@
     "bytes": 9290
   },
   "data/synthetic/seasonal_climate_scenarios.csv": {
-    "sha256": "b6a40ef791dd0048ba2930a082fffb4327ee1eda902f2ccaaff5db81470c41ac",
-    "bytes": 40987
+    "sha256": "2e11d14a9cafc3fe6f4e8e743ef4c3b18f5cc99bae9869e303e5a73261768863",
+    "bytes": 40958
   },
   "data/synthetic/seasonal_climate_scenarios.parquet": {
-    "sha256": "5bcfcc68b2c51b2499edd1635b57b6c756a8d1fbe694e8bb40cd12bbb22f8b8a",
-    "bytes": 9932
+    "sha256": "4a7f95ea93ad5bfb5959183d295492315d9f6a2ab20c8c40f92e7de8c019441a",
+    "bytes": 9733
   },
   "data/synthetic/warning_communication_scenarios.csv": {
-    "sha256": "0abb69e08e52cb937014b24ab802a742d1edbf9f3549e300db1dfd34d0e9c3d8",
-    "bytes": 49647
+    "sha256": "ccdae1b5464bc0d6378a28ca301075d53f131907dbc6cde6e03a398bb01995f3",
+    "bytes": 49592
   },
   "data/synthetic/warning_communication_scenarios.parquet": {
-    "sha256": "ee7c20a158f971112e8c2c57e52153b7cb3366fc60a5dbd8c27b86ae92593d80",
-    "bytes": 12005
+    "sha256": "e5ded8c42392eacf9db567244c48e4241ebe3f573f3f5c80530f3d2d99872d4d",
+    "bytes": 11841
   },
   "data/synthetic/youth_climate_employment_profiles.csv": {
-    "sha256": "3cf07315ebc20a74373872876ea372e8aded63fc3d9aac0734337e7bc85a75c9",
-    "bytes": 78705
+    "sha256": "736db0d6504f1738dbfde7dd46c0043e0e3aba6e3c30fafc07857b5ac1250dbc",
+    "bytes": 79363
   },
   "data/synthetic/youth_climate_employment_profiles.parquet": {
-    "sha256": "007843a8dddaca72f64f2d08188d8f0595705c228292546cc985e8a4a3a47c31",
-    "bytes": 11744
+    "sha256": "437ac9f1dbb1f70dbe02cf9c452f1677a01eb3499f9de861a997bb4841224cd3",
+    "bytes": 11663
   },
   "docs/deployment_handover_dell_7540.md": {
     "sha256": "216b01c9d649f8bc6b75f04fe2e131a438c8ffc0543829712c59cedd65e73baf",
     "bytes": 1193
   },
   "docs/index.html": {
-    "sha256": "3366bf9b827bcc5ea23f56703f6faa8226020c2b610a6103d4fa0ad41c3e55b9",
-    "bytes": 431229
+    "sha256": "b49b230c77d830a08f4f71fdabf585969b31c6c586d046aa519d50c9d6f18ce0",
+    "bytes": 432859
   },
   "governance/approval_register.csv": {
     "sha256": "a7ef74daae16116dbbe7952c9b5c3812e8583a2add2df63bc9b008fb7e786c34",
@@ -468,7 +468,7 @@
     "bytes": 1167
   },
   "pyproject.toml": {
-    "sha256": "77ae62db708afab98f3060992d8bd3036f422d3a0faf7593c5878acfc1182564",
+    "sha256": "89d87d2ad84a2ff9f45bbe6faff76c0cc413629208afd903b1311596bcb467bf",
     "bytes": 85
   },
   "reports/audit/01_indonesia_climate_info_justice_landscape.md": {
@@ -478,6 +478,10 @@
   "reports/audit/13_regulatory_rights_data_governance_report.md": {
     "sha256": "e512271a7f05afb4ec04946a0aa5c5a6963879932e586f0c7cc73da413550c4f",
     "bytes": 1138
+  },
+  "reports/audit/changes_v1.1.0.csv": {
+    "sha256": "5a344829f1f08dff286afec532ed628c998d6352dfaddec263ed59c2fb3c9c00",
+    "bytes": 515130
   },
   "reports/climate/02_official_climate_weather_source_inventory.md": {
     "sha256": "0c371c36686bd0de61e71c8b625127b1d8a73a43c81b5c25fe17064cc72ba32a",
@@ -580,7 +584,7 @@
     "bytes": 88
   },
   "src/carye_acij_ew_fclpea/constants.py": {
-    "sha256": "5f7ac62998755b6d829585dea38971bb02ddb42483375d6803f9dba2527de646",
+    "sha256": "7b2161c9f04d87ba1d444a01a9c3baac64885e9b0a872dda0b5b15bd0afc8dab",
     "bytes": 12873
   },
   "src/carye_acij_ew_fclpea/employment/__init__.py": {
@@ -596,8 +600,8 @@
     "bytes": 3127
   },
   "src/carye_acij_ew_fclpea/evaluation/simulator.py": {
-    "sha256": "b2eaaf88a2a9dce1570bf0bc16a7ef6dbed5db49b65a93f55724b6926d51d5ef",
-    "bytes": 2289
+    "sha256": "cca4dd5d8d0bf732afc538b73d8d80f177b5bd597aa183dac7f1b9c3c41d35b9",
+    "bytes": 2353
   },
   "src/carye_acij_ew_fclpea/exposure/__init__.py": {
     "sha256": "e1c57ae1f7259eaf81950960532d3b8bcdd88a6da9a00adf082a30efbcd7a357",
@@ -702,6 +706,10 @@
   "tests/test_temporal_validity.py": {
     "sha256": "b147656c5eac2096f4dfcb42da65784b9352887b1b92b9a2fd599b796e9721f2",
     "bytes": 492
+  },
+  "tests/test_v1_1_0_corrections.py": {
+    "sha256": "8cbdef53090dafafdae818e6e663ac8c01ea79c184b7013a26bddd5646d696ff",
+    "bytes": 3104
   },
   "tests/test_warning_thresholds.py": {
     "sha256": "b2293a25695d523556750387ffe863d7d645203f4858ef2cf53f4244d5fc648b",
