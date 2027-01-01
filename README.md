@@ -1,4 +1,6 @@
-# CARYE-ACIJ-EW-FCLPEA v1.0.0
+# CARYE-ACIJ-EW-FCLPEA v1.1.0
+
+[![DOI](https://img.shields.io/badge/DOI-10.34740%2Fkaggle%2Fdsv%2F25597460-blue)](https://doi.org/10.34740/kaggle/dsv/25597460)
 
 **Micro-Agent 62 — Community Affordable Rural Youth Agricultural Climate-Information Justice, Early Warning, Forecast Communication & Last-Mile Preparedness Employment Agent**
 
@@ -12,3 +14,25 @@
 - **18 Markdown Reports** under `reports/`.
 - **Governance Registers** under `governance/`.
 - **Zero-Additional-Cost Compliance:** Open-source Python stack only.
+
+## Version 1.1.0
+
+Please use this version, not 1.0.0. It corrects two legal dates, adds two laws and removes combinations that made no sense. All synthetic values are still invented, and the warning thresholds are not BMKG thresholds. Row IDs, row counts and columns of the synthetic tables are unchanged. See [CHANGELOG.md](CHANGELOG.md); every changed cell is in [reports/audit/changes_v1.1.0.csv](reports/audit/changes_v1.1.0.csv).
+
+- **Dataset on Kaggle:** [CARYE Agent 62 Climate Justice Synthetic Pilot](https://www.kaggle.com/datasets/judicialcollege/carye-62-climate-info-justice-synthetic-pilot), with a [data check notebook](https://www.kaggle.com/code/judicialcollege/carye-62-climate-info-justice-data-check). The CSV and Parquet files here equal Kaggle version 3.
+- **Only real content:** the six laws in `data/reference/verified_legal_anchors.csv` and the data portals in `data/reference/official_sources_verified.csv`.
+
+## Tests
+
+```bash
+pip install -r requirements.txt
+python -m pytest -q
+```
+
+## How to cite
+
+Mustafa, Cecep (2027). CARYE Agent 62 Climate Justice Synthetic Pilot (version 1.1.0) [Data set]. Kaggle. https://doi.org/10.34740/kaggle/dsv/25597460 · ORCID: https://orcid.org/0000-0003-0037-497X
+
+## Licence
+
+Code and schemas: MIT. Synthetic data: CC BY 4.0, as on Kaggle. Official data stay under the terms of their sources.

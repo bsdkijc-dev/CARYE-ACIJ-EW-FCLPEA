@@ -36,7 +36,7 @@ def run_policy_simulations() -> list[dict]:
                 "potential_exclusion_risk": (
                     "High exclusion of offline/low-literacy groups" if sid <= 2 else "Requires ongoing non-digital redundancy"
                 ),
-                "uncertainty_note": "Synthetic scenario estimate only; requires real-world validation before policy use.",
+                "uncertainty_note": "Assumption, not a result: from scenario 3 on, outcomes rise by a fixed step with the scenario number and do not depend on cost. Not for policy use.",
             }
         )
     return rows
